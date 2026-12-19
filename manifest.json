@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 11:12",
+ "updated": "2026-12-19 11:35",
  "reports": [
   {
    "slug": "v4-2sleeve-2022-2026",
@@ -110,6 +110,17 @@
    "mdd": -0.0897,
    "sharpe": 1.7,
    "years": 4.66
+  },
+  {
+   "slug": "crypto-j-funding-avoid",
+   "title": "크립토 J — 4h 양방향·레짐·DD스로틀·펀딩회피 (3년)",
+   "date": "2026-12-19",
+   "score": 78,
+   "verdict": "조건부 실전 검토 가능",
+   "cagr": 0.1035,
+   "mdd": -0.2073,
+   "sharpe": 0.47,
+   "years": 3.0
   }
  ]
 }
