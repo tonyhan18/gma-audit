@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 회고 — 손 투자에서 자동매매까지</title>
+<style>
+:root{--bg:#0f1117;--card:#161a22;--fg:#e8eaf0;--dim:#8b93a7;--green:#4ade80;--red:#f87171;--line:#2a2f3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font-family:-apple-system,"Apple SD Gothic Neo","Pretendard",sans-serif;line-height:1.5}
+.slide{min-height:100vh;padding:8vh 8vw;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid var(--line);scroll-snap-align:start}
+body{scroll-snap-type:y proximity}
+.kicker{color:var(--green);font-size:14px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:clamp(30px,5vw,58px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+h2{font-size:clamp(24px,3.4vw,40px);font-weight:750;letter-spacing:-.02em;margin-bottom:26px}
+.big{font-size:clamp(48px,9vw,120px);font-weight:850;letter-spacing:-.04em;line-height:1}
+.green{color:var(--green)}.red{color:var(--red)}.dim{color:var(--dim)}
+p{font-size:clamp(16px,1.7vw,22px);color:var(--dim);max-width:60ch}
+.grid{display:grid;gap:18px;margin-top:28px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.card .n{font-size:clamp(28px,3.6vw,46px);font-weight:800;letter-spacing:-.03em}
+.card .l{font-size:14px;color:var(--dim);margin-top:6px}
+img{width:100%;border-radius:14px;border:1px solid var(--line);margin-top:18px;display:block}
+.quote{border-left:4px solid var(--green);padding-left:22px;font-size:clamp(22px,3vw,38px);font-weight:700;line-height:1.3}
+.flow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px;font-size:clamp(14px,1.5vw,19px)}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-weight:600}
+.arrow{color:var(--dim)}
+table{border-collapse:collapse;width:100%;margin-top:22px;font-size:clamp(14px,1.45vw,18px)}
+td,th{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left}
+th{color:var(--dim);font-weight:600;font-size:14px}
+td:last-child,th:last-child{text-align:right}
+ol{margin:22px 0 0 1.2em;font-size:clamp(17px,1.8vw,23px);line-height:1.9}
+ol li::marker{color:var(--green);font-weight:800}
+.tag{display:inline-block;font-size:13px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin:0 8px 8px 0}
+a{color:var(--green);text-decoration:none;font-weight:600}
+.foot{margin-top:34px;color:var(--dim);font-size:14px}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide">
+  <div class="kicker">2026 회고</div>
+  <h1>손 투자에서<br>자동매매까지</h1>
+  <p style="margin-top:26px">1년 동안 무엇을 잃고, 무엇을 만들었는지.</p>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="kicker">1막 · 초반</div>
+  <h2>손으로 샀다. 그리고 잃었다.</h2>
+  <div class="grid g3">
+    <div class="card"><div class="n red">0</div><div class="l">매매 규칙</div></div>
+    <div class="card"><div class="n red">0</div><div class="l">기록</div></div>
+    <div class="card"><div class="n red">0</div><div class="l">복기</div></div>
+  </div>
+  <p style="margin-top:28px">차트를 보고, 뉴스를 보고, 감으로 눌렀다.<br>결과는 <span class="red">손실</span> — 그리고 같은 실수의 반복.</p>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="kicker">전환점</div>
+  <div class="quote">“사람이 직접 하지 말고,<br>자동매매를 돌려야 한다.”</div>
+  <p style="margin-top:26px">오래전 투자 아저씨가 하신 말씀.<br>그때는 흘려들었는데, 손실 뒤에 다시 떠올랐다.</p>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="kicker">2막 · 적응</div>
+  <h2>AI 시대에 처음엔 못 따라갔다</h2>
+  <div class="grid g3">
+    <div class="card"><div class="n">1</div><div class="l">AI로 뭘 하는지 모름</div></div>
+    <div class="card"><div class="n">2</div><div class="l">학회·발표로 강제 학습</div></div>
+    <div class="card"><div class="n green">3</div><div class="l">AI로 직접 개발</div></div>
+  </div>
+  <p style="margin-top:28px">남에게 설명하려고 준비하면서 가장 많이 배웠다.<br>이제는 코드·백테스트·검증을 AI와 함께 굴린다.</p>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="kicker">만든 것</div>
+  <h2>3계좌 자동매매 시스템</h2>
+  <div class="flow">
+    <span class="step">수집</span><span class="arrow">→</span>
+    <span class="step">검증</span><span class="arrow">→</span>
+    <span class="step">신호</span><span class="arrow">→</span>
+    <span class="step">계획</span><span class="arrow">→</span>
+    <span class="step">주문</span><span class="arrow">→</span>
+    <span class="step">기록·복기</span>
+  </div>
+  <div class="grid g3" style="margin-top:30px">
+    <div class="card"><div class="n">3</div><div class="l">계좌 (일반·ISA·바이낸스)</div></div>
+    <div class="card"><div class="n">4</div><div class="l">검증된 슬리브</div></div>
+    <div class="card"><div class="n green">0</div><div class="l">감정 개입</div></div>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="kicker">핵심 전략 v4</div>
+  <h2>2배 ETF + 추세 게이트</h2>
+  <div class="grid g4">
+    <div class="card"><div class="n green">7.2×</div><div class="l">4.67년 누적</div></div>
+    <div class="card"><div class="n">52.9%</div><div class="l">CAGR</div></div>
+    <div class="card"><div class="n red">-15.5%</div><div class="l">MDD</div></div>
+    <div class="card"><div class="n">3.41</div><div class="l">칼마</div></div>
+  </div>
+  <img src="img/v4_vs_qqq.png" alt="v4 vs QQQ">
+  <p class="foot">같은 기간 QQQ 보유: ×1.9</p>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="kicker">검증 ①</div>
+  <h2>비용이 4배가 되어도 무너지지 않는다</h2>
+  <img src="img/cost_waterfall.png" alt="비용 워터폴">
+  <p class="foot">편도 0.35% 스트레스 비용에서도 CAGR 49.9% — 손익분기 비용 0.5% 초과</p>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="kicker">검증 ②</div>
+  <h2>전략을 4개로 나눴다</h2>
+  <img src="img/strategies.png" alt="전략 4개">
+  <p class="foot">나스닥 베타에 몰린 1~3위를 쪼개려고 금·채권·달러, US100, 크립토를 추가</p>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="kicker">검증 ③</div>
+  <h2>외부 검증 도구로 채점</h2>
+  <div class="grid g4">
+    <div class="card"><div class="n green">78</div><div class="l">종합 / 100</div></div>
+    <div class="card"><div class="n">25/25</div><div class="l">현실 비용 성과</div></div>
+    <div class="card"><div class="n">21/25</div><div class="l">과최적화 저항</div></div>
+    <div class="card"><div class="n">6/15</div><div class="l">분산 (약점)</div></div>
+  </div>
+  <p style="margin-top:26px">수수료·슬리피지·펀딩비·리페인팅·과최적화·위기구간·몬테카를로를 한 번에.<br>
+  <span class="dim">룩어헤드 90/100 — 미래 데이터 누출 없음</span></p>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="kicker">배분</div>
+  <h2>수익 일부를 내주고 낙폭을 줄인다</h2>
+  <img src="img/allocation.png" alt="배분 비교">
+  <p class="foot">1단계 채택: v4 60% · US100 20% · 분산축 20% (크립토는 알림만)</p>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="kicker">영상 vs 현실</div>
+  <h2>“자동매매” 영상에서 말한 것들</h2>
+  <table>
+    <tr><th>영상의 주장</th><th>우리 실측</th></tr>
+    <tr><td>AI 단타는 14전 2승</td><td>룰 매매 45거래 승률 57.8%</td></tr>
+    <tr><td>두 개의 벽 — 알파↑, 검증↓</td><td>외부 검증 도구 도입 → 78점</td></tr>
+    <tr><td>살아남는 것은 추세추종·현금·분산</td><td>돈치안 추세 + 파킹 + 4슬리브</td></tr>
+    <tr><td>과최적화가 가장 큰 함정</td><td>워크포워드 5구간 · OOS 65.2%</td></tr>
+    <tr><td>기준 없이 AI 쓰면 아부만 돌아온다</td><td>강제 진입 해제, 규칙만 남김</td></tr>
+  </table>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="kicker">팁</div>
+  <h2>자동매매를 시작하려면</h2>
+  <ol>
+    <li>규칙을 코드로 적는다 — 감정이 못 들어갈 자리를 만든다</li>
+    <li>추세 필터(게이트)부터 붙인다 — 없으면 수익이 사라진다</li>
+    <li>비용·슬리피지·세금을 먼저 넣고 백테스트한다</li>
+    <li>검증 도구로 점수를 매긴다 — 70점 아래는 실전 금지</li>
+    <li>모의·소액으로 시작하고, 남는 현금은 파킹으로 굴린다</li>
+  </ol>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="kicker">마무리</div>
+  <h1>규칙을 만드는 데 1년,<br>그 규칙을 믿는 데 더 오래.</h1>
+  <div class="grid g3" style="margin-top:34px">
+    <div class="card"><div class="n green">7.2×</div><div class="l">전략 누적 (4.67년)</div></div>
+    <div class="card"><div class="n">78</div><div class="l">독립 검증 점수</div></div>
+    <div class="card"><div class="n">4</div><div class="l">분산된 슬리브</div></div>
+  </div>
+  <div style="margin-top:30px">
+    <span class="tag">검증 리포트</span>
+    <a href="https://tonyhan18.github.io/gma-audit/">tonyhan18.github.io/gma-audit</a>
+  </div>
+  <p class="foot">본 자료는 전략 규칙과 검증 결과만 담았으며, 계좌 잔고·개인 정보는 포함하지 않았습니다.</p>
+</section>
+
+<script>
+document.addEventListener('keydown',e=>{
+  const s=[...document.querySelectorAll('.slide')];
+  const y=window.scrollY;
+  let i=s.findIndex(el=>el.offsetTop>y+5);
+  if(i<0)i=s.length;
+  if(e.key==='ArrowDown'||e.key===' '){e.preventDefault();(s[i]||s[s.length-1]).scrollIntoView({behavior:'smooth'})}
+  if(e.key==='ArrowUp'){e.preventDefault();(s[Math.max(0,i-2)]).scrollIntoView({behavior:'smooth'})}
+});
+</script>
+</body>
+</html>
