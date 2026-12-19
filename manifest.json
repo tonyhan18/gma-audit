@@ -44,6 +44,17 @@
    "mdd": -0.2082,
    "sharpe": 0.43,
    "years": 9.99
+  },
+  {
+   "slug": "composite-v4-60-diversifier-40",
+   "title": "v4 60% + 분산 축 40% (합성)",
+   "date": "2026-12-19",
+   "score": 82,
+   "verdict": "조건부 실전 검토 가능",
+   "cagr": 0.3128,
+   "mdd": -0.0934,
+   "sharpe": 1.65,
+   "years": 4.66
   }
  ]
 }
