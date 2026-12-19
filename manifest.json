@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 10:56",
+ "updated": "2026-12-19 11:05",
  "reports": [
   {
    "slug": "v4-2sleeve-2022-2026",
@@ -33,6 +33,17 @@
    "mdd": -0.0717,
    "sharpe": 0.9,
    "years": 1.97
+  },
+  {
+   "slug": "diversifier-gold-bond-dollar",
+   "title": "분산 축 단독 — 금·장기채·달러 MA200 (10년)",
+   "date": "2026-12-19",
+   "score": 66,
+   "verdict": "보완 필요",
+   "cagr": 0.0225,
+   "mdd": -0.2082,
+   "sharpe": 0.43,
+   "years": 9.99
   }
  ]
 }
