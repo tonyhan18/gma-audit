@@ -319,6 +319,17 @@
    "mdd": -0.2558,
    "sharpe": 0.94,
    "years": 7.99
+  },
+  {
+   "slug": "kbatt-base-p0",
+   "title": "현행 2슬리브 기준선 P0",
+   "date": "2026-12-30",
+   "score": 77,
+   "verdict": "조건부 실전 검토 가능",
+   "cagr": 0.3305,
+   "mdd": -0.1301,
+   "sharpe": 1.51,
+   "years": 4.7
   }
  ]
 }
