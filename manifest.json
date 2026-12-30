@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 09:51",
+ "updated": "2026-12-30 14:42",
  "reports": [
   {
    "slug": "v4-2sleeve-2022-2026",
@@ -308,6 +308,17 @@
    "mdd": -0.2342,
    "sharpe": 0.78,
    "years": 3.0
+  },
+  {
+   "slug": "kbatt-sleeve-305720",
+   "title": "코스닥 배터리 슬리브 305720 단독 (invest-audit v2.3)",
+   "date": "2026-12-30",
+   "score": 77,
+   "verdict": "조건부 실전 검토 가능",
+   "cagr": 0.1541,
+   "mdd": -0.2558,
+   "sharpe": 0.94,
+   "years": 7.99
   }
  ]
 }
